@@ -1,0 +1,10 @@
+{%extends 'base.html'%}
+    {%block content%}
+        <h1>House: {{house}}</h1>
+        {%if house == 'Gryffindor'%}
+        <p>Founder: {{Gryffindor}}</p>
+        {%endif%}
+        {%if house == 'Slytherin'%}
+        <p>Founder: {{Slytherin}}</p>
+        {%endif%}
+    {%endblock content%}

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-i">
+        <meta http-equiv="X-UA-Compatable" content="IE-edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Harry Potter</title>
+    </head>
+    <body>
+        {%block content%} {%endblock content%}
+        
+        <ul>
+            {% for house in houses%}
+            <li><a href="{% url 'detail' house%}">{{house}}</a></li>
+            {% endfor %}
+        </ul>
+    </body>
+</html>
